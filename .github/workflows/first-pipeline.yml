@@ -1,0 +1,26 @@
+
+name: My First DevOps Pipeline
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Print hello message
+        run: echo "Hello DevOps"
+
+      - name: Check operating system
+        run: uname -a
+
+      - name: Check current directory
+        run: pwd
+
+      - name: List repository files
+        run: ls -la
