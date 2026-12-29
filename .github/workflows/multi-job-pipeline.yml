@@ -18,11 +18,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Run tests
-        run: echo "Running tests"
+        run: exit 1
 
   deploy:
     needs: test
     runs-on: ubuntu-latest
     steps:
       - name: Deploy application
-        run: exit 1
+        run: echo "Deploying application"
