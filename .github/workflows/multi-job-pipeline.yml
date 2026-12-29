@@ -13,12 +13,12 @@ jobs:
       - name: Build application
         run: echo "Building application"
 
-  test:
+test:
     needs: build
     runs-on: ubuntu-latest
     steps:
       - name: Run tests
-        run: echo "Running tests"
+        run: exit 1
 
   deploy:
     needs: test
