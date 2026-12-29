@@ -24,3 +24,6 @@ jobs:
 
       - name: List repository files
         run: ls -la
+
+      - name: Simulate failure
+        run: exit 1
